@@ -15,22 +15,8 @@
 
 - 💻 專注 **全端 Web 開發**，熟悉前後端分離架構與 RESTful API 設計
 - 🏋️ 代表作 [**Fit AI**](https://github.com/Johnny77585/fit-ai) — AI 健身記錄 App（語音 / 照片 / 文字輸入）
-- 🎯 求職方向：**全端 / 後端 / 前端工程師**（可依履歷調整）
+- 🎯 求職方向：**全端 / 後端 / 前端工程師**
 - 📍 台灣
-
-> 💡 將下方 `<!-- TODO -->` 區塊改成你的學歷、LinkedIn、履歷連結後，推上 GitHub 即可顯示在個人首頁。
-
-<!-- TODO: 學歷範例 — 刪除此行並取消註解
-- 🎓 OO 大學 · 資訊相關科系 · 20XX 畢業
--->
-
-<!-- TODO: LinkedIn — 建立後替換網址
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
--->
-
-<!-- TODO: 履歷 PDF — 上傳至 Google Drive / Notion 後替換
-- 📄 [履歷下載](https://your-resume-link)
--->
 
 ---
 
